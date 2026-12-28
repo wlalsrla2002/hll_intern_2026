@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>퍼포먼스마케팅 인턴 교육 허브</title>
+<meta name="description" content="광고대행사 퍼포먼스마케팅 인턴 4주 표준 교육 커리큘럼 — 네이버, 카카오, 구글, Meta, 크리테오 등 전 매체 포함">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="beginner.css">
+</head>
+<body>
+
+<!-- ─── Sidebar ─── -->
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-badge">
+      <span class="logo-icon">🚀</span>
+      <div>
+        <div>PM 인턴 교육 허브</div>
+        <span class="logo-sub">Performance Marketing Onboarding</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="version-switcher" style="padding:16px 16px 0">
+    <div class="version-label">커리큘럼 버전</div>
+    <div class="version-tabs">
+      <button class="v-tab" data-version="short" onclick="setVersion('short',this)">2주</button>
+      <button class="v-tab active" data-version="standard" onclick="setVersion('standard',this)">4주</button>
+      <button class="v-tab" data-version="long" onclick="setVersion('long',this)">8주</button>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <div class="nav-section-title">메인</div>
+    <button class="nav-item active" onclick="showPage('home',this)">
+      <span class="nav-icon">🏠</span> 커리큘럼 홈
+    </button>
+
+    <div class="nav-section-title">주차별 학습</div>
+    <button class="nav-item" onclick="showPage('week1',this)">
+      <span class="nav-icon">📖</span> 1주차 — 기초 & 용어
+      <span class="nav-badge">5일</span>
+    </button>
+    <button class="nav-item" onclick="showPage('week2',this)">
+      <span class="nav-icon">🇰🇷</span> 2주차 — 국내 매체
+      <span class="nav-badge">5일</span>
+    </button>
+    <button class="nav-item" onclick="showPage('week3',this)">
+      <span class="nav-icon">🌐</span> 3주차 — 글로벌 매체
+      <span class="nav-badge">5일</span>
+    </button>
+    <button class="nav-item" onclick="showPage('week4',this)">
+      <span class="nav-icon">📊</span> 4주차 — 분석 & 프로젝트
+      <span class="nav-badge">5일</span>
+    </button>
+
+    <div class="nav-section-title">참고 자료</div>
+    <button class="nav-item" onclick="showPage('media',this)">
+      <span class="nav-icon">📡</span> 매체 가이드
+    </button>
+    <button class="nav-item" onclick="showPage('glossary',this)">
+      <span class="nav-icon">📚</span> 광고 용어 사전
+    </button>
+    <button class="nav-item" onclick="showPage('specs',this)">
+      <span class="nav-icon">📐</span> 소재 규격표
+    </button>
+    <button class="nav-item" onclick="showPage('faq',this)">
+      <span class="nav-icon">❓</span> 자주 묻는 질문
+    </button>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span>전체 진도</span>
+        <span id="progressPct">0%</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progressBar"></div>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<!-- ─── Main ─── -->
+<main>
+
+  <!-- ══ HOME ══ -->
+  <div class="page active" id="page-home">
+    <div class="hero">
+      <div class="hero-eyebrow">✦ 광고대행사 공식 온보딩 가이드 v2.0</div>
+      <h1 class="hero-title">퍼포먼스마케팅<br><span class="highlight">인턴 교육 허브</span></h1>
+      <p class="hero-desc">국내외 주요 9개 매체를 체계적으로 배우는 4주 표준 커리큘럼.<br>이론부터 실전 프로젝트까지, 단계별로 완성하세요.</p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">4</span>
+          <span class="stat-label">주 표준 과정</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">20</span>
+          <span class="stat-label">일차 학습</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">9</span>
+          <span class="stat-label">개 매체 포함</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">광고 용어 수록</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="versionBanner" class="version-banner standard" style="margin:0 48px 24px">
+      <span class="banner-icon">🟢</span>
+      <div class="banner-text">
+        <div class="banner-title">표준 4주 버전 (권장)</div>
+        <div class="banner-desc">전체 Day 1~20 진행 | 주요 매체 균형 실습 + 최종 발표</div>
+      </div>
+    </div>
+
+    <div class="section-wrap" style="padding-top:0">
+      <div class="section-header">
+        <span class="section-title">주차별 커리큘럼</span>
+        <span style="font-size:12px;color:var(--text-muted)">각 Day를 클릭하면 상세 내용을 확인할 수 있어요</span>
+      </div>
+
+      <div class="weeks-grid">
+        <!-- Week 1 -->
+        <div class="week-card" onclick="showPage('week1', document.querySelector('[onclick*=week1]'))">
+          <div class="week-gradient-bar"></div>
+          <div class="week-card-header">
+            <div class="week-num">Week 01</div>
+            <div class="week-title">디지털 광고 기초 & 용어</div>
+            <div class="week-subtitle">KPI 지표 · 타겟팅 · 매체 생태계 이해</div>
+          </div>
+          <div class="week-card-body">
+            <div class="day-list" id="mini-week1">
+              <div class="day-item" data-day="day1" onclick="openModal('day1',event)">
+                <span class="day-badge">Day 1</span>
+                <span class="day-text">오리엔테이션 & 팀 온보딩</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day2" onclick="openModal('day2',event)">
+                <span class="day-badge">Day 2</span>
+                <span class="day-text">퍼포먼스 마케팅 개념 이해</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day3" onclick="openModal('day3',event)">
+                <span class="day-badge">Day 3</span>
+                <span class="day-text">핵심 KPI 지표 마스터</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day4" onclick="openModal('day4',event)">
+                <span class="day-badge">Day 4</span>
+                <span class="day-text">타겟팅 & 추적 기술 이해</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day5" onclick="openModal('day5',event)">
+                <span class="day-badge">Day 5</span>
+                <span class="day-text">매체 생태계 비교 & 정리</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Week 2 -->
+        <div class="week-card" onclick="showPage('week2', document.querySelector('[onclick*=week2]'))">
+          <div class="week-gradient-bar"></div>
+          <div class="week-card-header">
+            <div class="week-num">Week 02</div>
+            <div class="week-title">국내 매체 실습</div>
+            <div class="week-subtitle">네이버 SA · 네이버 GFA · 카카오모먼트</div>
+          </div>
+          <div class="week-card-body">
+            <div class="day-list" id="mini-week2">
+              <div class="day-item" data-day="day6" onclick="openModal('day6',event)">
+                <span class="day-badge">Day 6</span>
+                <span class="day-text">네이버 검색광고(SA) 실습</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day7" onclick="openModal('day7',event)">
+                <span class="day-badge">Day 7</span>
+                <span class="day-text">네이버 성과형 DA(GFA) 실습</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day8" onclick="openModal('day8',event)">
+                <span class="day-badge">Day 8</span>
+                <span class="day-text">카카오모먼트 실습</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day9" onclick="openModal('day9',event)">
+                <span class="day-badge">Day 9</span>
+                <span class="day-text">국내 매체 통합 실습</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day10" onclick="openModal('day10',event)">
+                <span class="day-badge">Day 10</span>
+                <span class="day-text">복습 & 퀴즈</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Week 3 -->
+        <div class="week-card" id="week3-card" onclick="showPage('week3', document.querySelector('[onclick*=week3]'))">
+          <div class="week-gradient-bar"></div>
+          <div class="week-card-header">
+            <div class="week-num">Week 03</div>
+            <div class="week-title">글로벌 매체 + 소재 기획</div>
+            <div class="week-subtitle">구글 · 크리테오 · Meta · 틱톡 · 소재 규격</div>
+          </div>
+          <div class="week-card-body">
+            <div class="day-list">
+              <div class="day-item" data-day="day11" onclick="openModal('day11',event)">
+                <span class="day-badge">Day 11</span>
+                <span class="day-text">구글 광고 실습 (PMAX·검색·앱)</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day12" onclick="openModal('day12',event)">
+                <span class="day-badge">Day 12</span>
+                <span class="day-text">크리테오(Criteo) 실습</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day13" onclick="openModal('day13',event)">
+                <span class="day-badge">Day 13</span>
+                <span class="day-text">Meta & 기타 매체 개요</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day14" onclick="openModal('day14',event)">
+                <span class="day-badge">Day 14</span>
+                <span class="day-text">소재 규격 & 카피라이팅</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day15" onclick="openModal('day15',event)">
+                <span class="day-badge">Day 15</span>
+                <span class="day-text">매체 믹스 전략 수립</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Week 4 -->
+        <div class="week-card" id="week4-card" onclick="showPage('week4', document.querySelector('[onclick*=week4]'))">
+          <div class="week-gradient-bar"></div>
+          <div class="week-card-header">
+            <div class="week-num">Week 04</div>
+            <div class="week-title">데이터 분석 & 실전 프로젝트</div>
+            <div class="week-subtitle">GA4 · 리포팅 · 최적화 · 최종 발표</div>
+          </div>
+          <div class="week-card-body">
+            <div class="day-list">
+              <div class="day-item" data-day="day16" onclick="openModal('day16',event)">
+                <span class="day-badge">Day 16</span>
+                <span class="day-text">GA4 & 전환 추적 기초</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day17" onclick="openModal('day17',event)">
+                <span class="day-badge">Day 17</span>
+                <span class="day-text">리포팅 & 대시보드 제작</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day18" onclick="openModal('day18',event)">
+                <span class="day-badge">Day 18</span>
+                <span class="day-text">캠페인 최적화 & 커뮤니케이션</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day19" onclick="openModal('day19',event)">
+                <span class="day-badge">Day 19</span>
+                <span class="day-text">미니 프로젝트 준비</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+              <div class="day-item" data-day="day20" onclick="openModal('day20',event)">
+                <span class="day-badge">Day 20</span>
+                <span class="day-text">🎓 최종 발표 & 수료</span>
+                <span class="day-check" onclick="toggleDone(this,event)"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /weeks-grid -->
+    </div>
+  </div><!-- /home -->
+
+  <!-- ══ WEEK PAGES (공통 템플릿처럼 JS로 렌더링) ══ -->
+  <div class="page" id="page-week1"></div>
+  <div class="page" id="page-week2"></div>
+  <div class="page" id="page-week3"></div>
+  <div class="page" id="page-week4"></div>
+
+  <!-- ══ MEDIA ══ -->
+  <div class="page" id="page-media">
+    <div class="hero" style="padding-bottom:0">
+      <div class="hero-eyebrow">📡 매체 가이드</div>
+      <h1 class="hero-title" style="font-size:32px">매체별 핵심 정리</h1>
+      <p class="hero-desc" style="margin-bottom:0">각 매체의 특징, 강점, 주요 캠페인 유형을 한눈에 확인하세요.</p>
+    </div>
+    <div class="section-wrap">
+      <div class="media-grid" id="mediaGrid"></div>
+    </div>
+  </div>
+
+  <!-- ══ GLOSSARY ══ -->
+  <div class="page" id="page-glossary">
+    <div class="hero" style="padding-bottom:0">
+      <div class="hero-eyebrow">📚 광고 용어 사전</div>
+      <h1 class="hero-title" style="font-size:32px">광고 용어 사전</h1>
+      <p class="hero-desc" style="margin-bottom:0">퍼포먼스 마케터라면 반드시 알아야 할 핵심 용어 50+</p>
+    </div>
+    <div class="section-wrap">
+      <div class="glossary-search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="glossarySearch" placeholder="용어 검색... (예: ROAS, CTR, 픽셀)" oninput="filterGlossary()">
+      </div>
+      <div class="glossary-filter" id="glossaryFilter"></div>
+      <div class="glossary-grid" id="glossaryGrid"></div>
+    </div>
+  </div>
+
+  <!-- ══ SPECS ══ -->
+  <div class="page" id="page-specs">
+    <div class="hero" style="padding-bottom:0">
+      <div class="hero-eyebrow">📐 소재 규격</div>
+      <h1 class="hero-title" style="font-size:32px">매체별 소재 규격표</h1>
+      <p class="hero-desc" style="margin-bottom:0">광고 소재 제작 전 반드시 확인하세요. 매체별 이미지·영상 규격과 주의사항.</p>
+    </div>
+    <div class="section-wrap">
+      <div class="spec-grid" id="specGrid"></div>
+    </div>
+  </div>
+
+  <!-- ══ FAQ ══ -->
+  <div class="page" id="page-faq">
+    <div class="hero" style="padding-bottom:0">
+      <div class="hero-eyebrow">❓ 자주 묻는 질문</div>
+      <h1 class="hero-title" style="font-size:32px">초보자 FAQ</h1>
+      <p class="hero-desc" style="margin-bottom:0">인턴들이 가장 많이 헷갈리는 질문과 답변을 모았습니다.</p>
+    </div>
+    <div class="section-wrap">
+      <div class="faq-grid" id="faqGrid"></div>
+    </div>
+  </div>
+
+</main>
+
+<!-- ─── Welcome Modal ─── -->
+<div class="welcome-overlay" id="welcomeOverlay">
+  <div class="welcome-modal">
+    <span class="welcome-emoji">🚀</span>
+    <h2 class="welcome-title">환영합니다!</h2>
+    <p class="welcome-desc">퍼포먼스마케팅 인턴 교육 허브입니다.<br>처음 오셨나요? 아래 순서대로 시작해보세요.</p>
+    <div class="welcome-steps">
+      <div class="welcome-step"><div class="welcome-step-num">1</div>왼쪽 사이드바에서 커리큘럼 버전을 선택하세요 (2주/4주/8주)</div>
+      <div class="welcome-step"><div class="welcome-step-num">2</div>1주차부터 순서대로 각 Day를 클릭해 상세 내용을 확인하세요</div>
+      <div class="welcome-step"><div class="welcome-step-num">3</div>각 Day의 체크박스를 클릭하면 진도가 기록됩니다</div>
+      <div class="welcome-step"><div class="welcome-step-num">4</div>광고 용어가 헷갈리면 왼쪽 "광고 용어 사전"을 활용하세요</div>
+    </div>
+    <button class="welcome-btn" onclick="closeWelcome()">시작하기 →</button>
+  </div>
+</div>
+
+<!-- ─── Day Detail Modal ─── -->
+<div class="detail-overlay" id="detailOverlay" onclick="closeModalOutside(event)">
+  <div class="detail-modal" id="detailModal">
+    <div class="modal-header">
+      <div class="modal-eyebrow" id="modalEyebrow"></div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
